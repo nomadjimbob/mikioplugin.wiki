@@ -1,5 +1,5 @@
 ```
-<card-footer>
+<card-footer [small]>
 
 </card-footer>
 ```
