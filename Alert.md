@@ -1,3 +1,5 @@
-`<alert [primary|secondary|success|danger|warning|info|light|dark]>
+```
+<alert [primary|secondary|success|danger|warning|info|light|dark]>
 
-</alert>`
+</alert>
+```
