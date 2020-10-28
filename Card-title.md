@@ -1,5 +1,0 @@
-```
-<card-title>
-
-</card-title>
-```
