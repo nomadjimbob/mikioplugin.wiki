@@ -66,7 +66,9 @@ Adds buttons to your DokuWiki pages that can also be links using the [URL common
 **small**: Applies a small size format to the button\
 **large**: Applies a large size format to the button\
 **active**: Applies the active format to the button\
-**disabled**: Applies the disabled format to the button. Clicking the button will also be ignored
+**disabled**: Applies the disabled format to the button. Clicking the button will also be ignored\
+\
+**collapse-id**: The collapse element to toggle
 
 # Button Groups
 ![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/button_group.png)
