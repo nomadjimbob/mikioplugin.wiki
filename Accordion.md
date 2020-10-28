@@ -14,5 +14,5 @@ By default, accordion items are collapsed. You can use the `show` attribute to d
 ```
 
 #### Attributes (Accordion item)
-**title**: Sets the displayed title for the accordion item (required)
+**title**: Sets the displayed title for the accordion item (required)\
 **show**: Expands the accordion item by default
