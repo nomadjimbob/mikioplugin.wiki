@@ -27,6 +27,7 @@ Elements
   - [Grids](Columns,-Rows-&-Grids#Grids)
 - [Heading](Heading)
 - [Horizontal Line](Horizontal-line)
+- [Pagenation](Pagenation)
 - [Quiz](Quiz)
 - [Statistic](Statistic)
 - [Step](Step)
