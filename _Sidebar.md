@@ -20,3 +20,4 @@ Elements
 - [Button](Button)
   - [Button Group](Button#Button-Groups)
 - [Card](Card)
+- [Collapse](Collapse)
