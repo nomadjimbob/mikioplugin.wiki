@@ -14,6 +14,7 @@ Common Attributes
 Elements
 - [Accordion](Accordion)
 - [Alert](Alert)
+- [Anchor](Anchor)
 - [Badge](Badge)
 - [Blockquote](Blockquote)
 - [Box](Box)
