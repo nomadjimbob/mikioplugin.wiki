@@ -11,6 +11,31 @@ Adds a shadow to an element
 <button shadow-sm>Small shadow</button>
 ```
 
+## Styles
+![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/alerts.png)
+
+Styles elements using the standard Bootstrap colors. Supports the styles:
+  * primary
+  * secondary
+  * success
+  * danger
+  * warning
+  * info
+  * light
+  * dark
+
+#### Example Syntax
+```
+<alert>A simple primary alert - check it out!</alert>
+<alert secondary>A simple secondary alert - check it out!</alert>
+<alert success>A simple success alert - check it out!</alert>
+<alert danger>A simple danger alert - check it out!</alert>
+<alert warning>A simple warning alert - check it out!</alert>
+<alert info>A simple info alert - check it out!</alert>
+<alert light>A simple light alert - check it out!</alert>
+<alert dark>A simple dark alert - check it out!</alert>
+```
+
 ## Text Alignment
 ![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/card_text_alignment.png)
 
