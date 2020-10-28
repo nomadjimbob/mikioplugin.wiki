@@ -3,7 +3,7 @@
 
 Adds a shadow to an element
 
-#### Example Syntax
+### Example Syntax
 ```
 <button>No shadow</button>
 <button shadow>Normal shadow</button>
@@ -24,7 +24,7 @@ Styles elements using the standard Bootstrap colors. Supports the styles:
   * light
   * dark
 
-#### Example Syntax
+### Example Syntax
 ```
 <alert>A simple primary alert - check it out!</alert>
 <alert secondary>A simple secondary alert - check it out!</alert>
@@ -41,7 +41,7 @@ Styles elements using the standard Bootstrap colors. Supports the styles:
 
 Aligns text within an element
 
-#### Example Syntax
+### Example Syntax
 ```
 <card title="Special title treatment" width=18em text-left>
 With supporting text below as a natural lead-in to additional content.
@@ -57,4 +57,16 @@ With supporting text below as a natural lead-in to additional content.
 With supporting text below as a natural lead-in to additional content.
 <button>Go somewhere</button>
 </card>
+```
+
+## Width
+![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/alert_width_shadow.png)
+
+Sets the width of the element. Sizes can be in `%`, `px`, `rem` or `em`.
+
+### Example Syntax
+```
+<alert danger width=20em shadow>
+  <mikio-icon fa exclamation-triangle>This is a danger alert with a set width and shadow
+</alert>
 ```
