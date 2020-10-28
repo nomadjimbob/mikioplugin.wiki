@@ -13,5 +13,5 @@ Add a styled blockquote
 ```
 
 ## Attributes
-**cite**: Highlights the cite within the footer attribute.
+**cite**: Highlights the cite within the footer attribute.\
 **footer**: Adds a footer to the blockquote element.
