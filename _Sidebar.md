@@ -8,6 +8,7 @@ Common Attributes
 - [Styles](Common-Attributes#styles)
 - [Text alignment](Common-Attributes#text-alignment)
 - [URL](Common-Attributes#url)
+- [Vertical Alignment](Common-Attributes#vertical-alignment)
 - [Width](Common-Attributes#width)
 
 Elements
