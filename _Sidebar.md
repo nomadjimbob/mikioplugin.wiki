@@ -30,6 +30,7 @@ Elements
 - [Listgroup](Listgroup)
 - [Pagenation](Pagenation)
 - [Placeholder](Placeholder)
+- [Progressbar](Progressbar)
 - [Quiz](Quiz)
 - [Statistic](Statistic)
 - [Step](Step)
