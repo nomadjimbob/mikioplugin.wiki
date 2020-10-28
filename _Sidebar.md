@@ -7,3 +7,4 @@ Common Attributes
 
 Elements
 - [Accordion](Accordion)
+- [Alert](Alert)
