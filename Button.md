@@ -70,6 +70,7 @@ Adds buttons to your DokuWiki pages that can also be links using the [URL common
 
 # Button Groups
 ![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/button_group.png)
+![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/button_group_vertical.png)
 
 Combines buttons into a non-breaking group
 
