@@ -4,4 +4,4 @@ Common Attributes
 - [Shadow](Shadow)
 
 Elements
-- [Accordian](Accordian)
+- [Accordion](Accordion)
