@@ -31,6 +31,16 @@ Applies a border to the element.
 </row>
 ```
 
+## Height
+![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/box_height.png)
+
+Sets the height of the element. Sizes can be in `%`, `px`, `rem` or `em`.
+
+### Example Syntax
+```
+<box width=10em height=10em border-color=pink>This is some text</box>
+```
+
 ## Rounded Corners
 ![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/box_rounded_corner.png)
 
