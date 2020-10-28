@@ -67,3 +67,22 @@ Adds buttons to your DokuWiki pages that can also be links using the [URL common
 **large**: Applies a large size format to the button\
 **active**: Applies the active format to the button\
 **disabled**: Applies the disabled format to the button. Clicking the button will also be ignored
+
+# Button Groups
+![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/button_group.png)
+
+Combines buttons into a non-breaking group
+
+## Example Syntax
+```
+<button-group>
+<button>A button</button>
+<button secondary>A button</button>
+<button success>A button</button>
+</button-group>
+```
+
+## Attributes (Button Group)
+**small**: Applies a small size format to the button group and its containing buttons\
+**large**: Applies a large size format to the button group and its containing buttons\
+**vertical**: Displayed the button group vertically
