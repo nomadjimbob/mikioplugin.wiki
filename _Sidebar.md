@@ -30,3 +30,4 @@ Elements
 - [Quiz](Quiz)
 - [Statistic](Statistic)
 - [Step](Step)
+- [Tab Group](Tab-Group)
