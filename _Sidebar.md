@@ -12,6 +12,8 @@ Common Attributes
 - [Vertical Alignment](Common-Attributes#vertical-alignment)
 - [Width](Common-Attributes#width)
 
+[Set Attributes](Set-Attributes)
+
 Elements
 - [Accordion](Accordion)
 - [Alert](Alert)
