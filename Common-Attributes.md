@@ -1,3 +1,6 @@
+Common Attributes are available on most elements across the Mikio Plugin range.
+
+
 ## Alignment
 ![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/alert_alignment.png)
 
