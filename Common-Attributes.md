@@ -76,9 +76,9 @@ With supporting text below as a natural lead-in to additional content.
 
 Some elements support a URL attribute that opens a page when the user clicks.
 
-External web pages are required to begin with http:// or https://
-Wiki pages can be written as the direct namespace
-Anchors must begin with #
+  * External web pages are required to begin with http:// or https://
+  * Wiki pages can be written as the direct namespace
+  * Anchors must begin with #
 
 ### Example Syntax
 ```
