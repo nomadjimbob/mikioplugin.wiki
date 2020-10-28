@@ -31,23 +31,6 @@ Applies a border to the element.
 </row>
 ```
 
-## Border
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/box_border.png)
-
-Applies a border to the element.
-
-**border-color**: sets the borders color. Supports CSS based values such as `HEX` and `RGBA`.\
-**border-width**: sets the borders width. Supports `px`, `em`, `rem` and `%`. Can also be formatted to support different widths for each side.
-
-### Example Syntax
-```
-<box width=10em text-center border-color=#ffff00>This is some text</box>
-<box width=10em text-center border-color=green border-width=10px>This is some text</box>
-<box width=10em text-center border-color=green border-width="10px 0 10px 0">This is some text</box>
-<box width=10em text-center border-color=rgba(0,0,0,.5) border-width=4px>This is some text</box>
-</row>
-```
-
 ## Rounded Corners
 ![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/box_rounded_corner.png)
 
@@ -107,6 +90,16 @@ With supporting text below as a natural lead-in to additional content.
 With supporting text below as a natural lead-in to additional content.
 <button>Go somewhere</button>
 </card>
+```
+
+## Tooltip
+![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/tooltip.png)
+
+Adds a tooltip that is displayed when the cursor hovers over
+
+### Example Syntax
+```
+<button tooltip="This is not a good tip">Hover me</button>
 ```
 
 ## URL
