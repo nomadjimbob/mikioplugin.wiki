@@ -26,4 +26,5 @@ Elements
 - [Columns, Rows & Grids](Columns,-Rows-&-Grids)
   - [Grids](Columns,-Rows-&-Grids#Grids)
 - [Heading](Heading)
+- [Horizontal Line](Horizontal-line)
 - [Quiz](Quiz)
