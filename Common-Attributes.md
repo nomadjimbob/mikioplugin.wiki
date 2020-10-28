@@ -1,5 +1,5 @@
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/button_shadow.png)
 ## Shadow
+![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/button_shadow.png)
 
 Adds a shadow to an element
 
@@ -11,8 +11,10 @@ Adds a shadow to an element
 <button shadow-sm>Small shadow</button>
 ```
 
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/card_text_alignment.png)
 ## Text Alignment
+![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/card_text_alignment.png)
+
+Aligns text within an element
 
 #### Example Syntax
 ```
