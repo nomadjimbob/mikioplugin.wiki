@@ -24,12 +24,15 @@ Elements
 - [Button](Button)
   - [Button Group](Button#Button-Groups)
 - [Card](Card)
+- [Carousel](Carousel) DRAFT
 - [Collapse](Collapse)
 - [Columns, Rows & Grids](Columns,-Rows-&-Grids)
   - [Grids](Columns,-Rows-&-Grids#Grids)
 - [Heading](Heading)
 - [Horizontal Line](Horizontal-line)
+- [Icons](Icons) DRAFT
 - [Listgroup](Listgroup)
+- [No Sidebar](No-Sidebar) DRAFT
 - [Pagenation](Pagenation)
 - [Placeholder](Placeholder)
 - [Progressbar](Progressbar)
