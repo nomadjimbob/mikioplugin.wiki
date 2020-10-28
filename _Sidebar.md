@@ -17,3 +17,4 @@ Elements
 - [Badge](Badge)
 - [Blockquote](Blockquote)
 - [Box](Box)
+- [Button](Button)
