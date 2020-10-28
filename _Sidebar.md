@@ -31,7 +31,7 @@
   - [Grids](Columns,-Rows-&-Grids#Grids)
 - [Heading](Heading)
 - [Horizontal Line](Horizontal-line)
-- [Icons](Icons) DRAFT
+- [Icons](Icons)
 - [Listgroup](Listgroup)
 - [Pagenation](Pagenation)
 - [Placeholder](Placeholder)
