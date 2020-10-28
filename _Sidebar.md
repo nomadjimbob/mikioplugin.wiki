@@ -3,6 +3,7 @@
 **Common Attributes**
 - [Alignment](Common-Attributes#alignment)
 - [Border](Common-Attributes#border)
+- [Height](Common-Attributes#height)
 - [Round Corners](Common-Attributes#rounded-corners)
 - [Shadow](Common-Attributes#shadow)
 - [Styles](Common-Attributes#styles)
