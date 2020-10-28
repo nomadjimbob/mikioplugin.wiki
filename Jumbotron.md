@@ -1,5 +1,0 @@
-```
-<jumbotron>
-
-</jumbotron>
-```
