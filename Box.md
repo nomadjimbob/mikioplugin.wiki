@@ -13,4 +13,4 @@ Used to enclose content for layouts and styling
 
 ## Attributes
 **reveal**: Covers the content inside the box, revealing the content when the mouse is hovered over the element\
-**reveal**: Adds a footer to the blockquote element.
+**reveal-text**: Text to show inside the reveal cover
