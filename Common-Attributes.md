@@ -1,3 +1,15 @@
+## Alignment
+![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/alert_alignment.png)
+
+Aligns an element on the page
+
+### Example Syntax
+```
+<alert dark align-left width=20em>This is a dark alert aligned left</alert>
+<alert dark align-center width=20em>This is a dark alert aligned center</alert>
+<alert dark align-right width=20em>This is a dark alert aligned right</alert>
+```
+
 ## Shadow
 ![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/button_shadow.png)
 
