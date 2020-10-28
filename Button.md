@@ -86,4 +86,4 @@ Combines buttons into a non-breaking group
 ## Attributes (Button Group)
 **small**: Applies a small size format to the button group and its containing buttons\
 **large**: Applies a large size format to the button group and its containing buttons\
-**vertical**: Displayed the button group vertically
+**vertical**: Displays the button group vertically
