@@ -33,7 +33,6 @@
 - [Horizontal Line](Horizontal-line)
 - [Icons](Icons) DRAFT
 - [Listgroup](Listgroup)
-- [No Sidebar](No-Sidebar) DRAFT
 - [Pagenation](Pagenation)
 - [Placeholder](Placeholder)
 - [Progressbar](Progressbar)
