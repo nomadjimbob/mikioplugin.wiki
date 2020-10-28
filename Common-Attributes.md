@@ -13,17 +13,52 @@ Aligns an element on the page
 <alert dark align-right width=20em>This is a dark alert aligned right</alert>
 ```
 
-## Shadow
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/button_shadow.png)
+## Border
+![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/box_border.png)
 
-Adds a shadow to an element
+Applies a border to the element.
+
+**border-color**: sets the borders color. Supports CSS based values such as `HEX` and `RGBA`.\
+**border-width**: sets the borders width. Supports `px`, `em`, `rem` and `%`. Can also be formatted to support different widths for each side.
+**round**: sets the border radius. Supports `px`, `em`, `rem` and `%`.
 
 ### Example Syntax
 ```
-<button>No shadow</button>
-<button shadow>Normal shadow</button>
-<button shadow-lg>Large shadow</button>
-<button shadow-sm>Small shadow</button>
+<box width=10em text-center border-color=#ffff00>This is some text</box>
+<box width=10em text-center border-color=green border-width=10px>This is some text</box>
+<box width=10em text-center border-color=green border-width="10px 0 10px 0">This is some text</box>
+<box width=10em text-center border-color=rgba(0,0,0,.5) border-width=4px>This is some text</box>
+</row>
+```
+
+## Border
+![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/box_border.png)
+
+Applies a border to the element.
+
+**border-color**: sets the borders color. Supports CSS based values such as `HEX` and `RGBA`.\
+**border-width**: sets the borders width. Supports `px`, `em`, `rem` and `%`. Can also be formatted to support different widths for each side.
+
+### Example Syntax
+```
+<box width=10em text-center border-color=#ffff00>This is some text</box>
+<box width=10em text-center border-color=green border-width=10px>This is some text</box>
+<box width=10em text-center border-color=green border-width="10px 0 10px 0">This is some text</box>
+<box width=10em text-center border-color=rgba(0,0,0,.5) border-width=4px>This is some text</box>
+</row>
+```
+
+## Rounded Corners
+![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/box_rounded_corner.png)
+
+Adds rounded corners (or border radius) to an element. Supports `px`, `em`, `rem` and `%`.
+
+### Example Syntax
+```
+<box width=10em round=.25em>{{:badgeduino_002b.jpg?nolink|}}</box>
+<box width=10em round=.5em>{{:badgeduino_002b.jpg?nolink|}}</box>
+<box width=10em round=40px>{{:badgeduino_002b.jpg?nolink|}}</box>
+<box width=10em round=100%>{{:badgeduino_002b.jpg?nolink|}}</box>
 ```
 
 ## Styles
