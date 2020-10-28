@@ -1,5 +1,85 @@
-```
-<card [image=] [overlay] [title=] [subtitle=] [listgroup] [nobody] [header=] [footer=] [placeholder-text=] [placeholder-colour=] [placeholder-text-colour=] [footer-image=] [footer-placeholder-text=] [footer-placeholder-colour=] [footer-placeholder-text-colour=] [horizontal] [footer-small]>
+![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/card.png)
 
+Creates a card element
+
+## Example Syntax
+```
+<card placeholder-text="Image cap" title="Card title" width=18em>
+Some quick example text to build on the card title and make up the bulk of the card's content.
+
+<button>Go somewhere</button>
+</card>
+```
+
+##
+![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/card_header_footer.png)
+
+```
+<card header="Featured" footer="2 days ago" title="Special title treatment" text-center>
+With supporting text below as a natural lead-in to additional content.
+
+<button>Go somewhere</button>
+</card>
+```
+
+## Horizontal
+![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/card_horizontal.png)
+
+```
+<card placeholder-text="Card image" title="Card title" footer="Last updated 3 mins ago" horizontal>This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</card>
+```
+
+## Attributes
+**title**: Inserts a title element into the cards body\
+**subtitle**: Inserts a subtitle element into the cards body\
+\
+**horizontal**: Displays the card horizontally\
+\
+**image**: Displays an image at the top of the card\
+**footer-image**: Displays an image at the bottom of the card\
+\
+**placeholder-text**: Displays a placeholder with the text at the top of the card\
+**footer-placeholder-text**: Displays a placeholder with the text at the bottom of the card\
+\
+**overlay**: Displays either the `image` or `placeholder-text` underneath the card
+\
+**header**: Displays a card header with text\
+**footer**: Displays a card footer with text\
+**footer-small**: Displays a card footer with small text
+
+# Individual Elements
+
+Card elements also support seperate elements instead of using attribute values for advanced designs:
+
+```
+<card width=18em no-body>
+<card-header>Fancy header</card-header>
+<card-body>
+<card-title>Special title treatment</card-title>
+With supporting text below as a natural lead-in to additional content.
+
+<button>Go somewhere</button>
+</card-body>
+<card-footer>Footer text</card-footer>
+</card>
+```
+
+### Listgroup Card
+
+An example of a card using a listgroup in the body. As the cards body has its own padding, the `flush` attribute is used on the listgroup to remove its own margins.
+
+```
+<card width=18em no-body>
+<card-header>Fancy header</card-header>
+<card-body>
+<card-title>Special title treatment</card-title>
+This is my list group
+</card-body>
+<listgroup flush>
+<listgroup-item>Item 1</listgroup-item>
+<listgroup-item>Item 2</listgroup-item>
+<listgroup-item>Item 3</listgroup-item>
+</listgroup>
+<card-footer>Footer text</card-footer>
 </card>
 ```
