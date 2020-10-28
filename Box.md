@@ -7,3 +7,10 @@ Used to enclose content for layouts and styling
 ```
 <box>{{:badgeduino_002b.jpg?nolink|}}</box>
 ```
+
+### Reveal
+![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/reveal.gif)
+
+## Attributes
+**reveal**: Covers the content inside the box, revealing the content when the mouse is hovered over the element\
+**reveal**: Adds a footer to the blockquote element.
