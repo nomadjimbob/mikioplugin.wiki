@@ -71,6 +71,20 @@ With supporting text below as a natural lead-in to additional content.
 </card>
 ```
 
+## URL
+![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/button.png)
+
+Some elements support a URL attribute that opens a page when the user clicks.
+
+External web pages are required to begin with http:// or https://
+Wiki pages can be written as the direct namespace
+Anchors must begin with #
+
+### Example Syntax
+```
+<button url="http://www.my_anchor.com/">Go to my_anchor</button>
+```
+
 ## Width
 ![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/alert_width_shadow.png)
 
