@@ -25,7 +25,7 @@
 - [Button](Button)
   - [Button Group](Button#Button-Groups)
 - [Card](Card)
-- [Carousel](Carousel) DRAFT
+- [Carousel](Carousel)
 - [Collapse](Collapse)
 - [Columns, Rows & Grids](Columns,-Rows-&-Grids)
   - [Grids](Columns,-Rows-&-Grids#Grids)
