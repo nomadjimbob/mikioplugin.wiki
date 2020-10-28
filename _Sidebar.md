@@ -1,7 +1,7 @@
 [**Home**](Home)
 
 Common Attributes
-- [Shadow](Shadow)
+- [Shadow](Common-Attributes#shadow)
 
 Elements
 - [Accordion](Accordion)
