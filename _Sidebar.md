@@ -1,6 +1,6 @@
 [**Home**](Home)
 
-Common Attributes
+**Common Attributes**
 - [Alignment](Common-Attributes#alignment)
 - [Border](Common-Attributes#border)
 - [Round Corners](Common-Attributes#rounded-corners)
@@ -14,7 +14,7 @@ Common Attributes
 
 [Set Attributes](Set-Attributes)
 
-Elements
+**Elements**
 - [Accordion](Accordion)
 - [Alert](Alert)
 - [Anchor](Anchor)
