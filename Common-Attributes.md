@@ -123,6 +123,17 @@ Some elements support a URL attribute that opens a page when the user clicks.
 <button url="http://www.my_anchor.com/">Go to my_anchor</button>
 ```
 
+
+## Vertical Alignment
+![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/vertical_align.png)
+
+Sets the elements vertical alignment
+
+### Example Syntax
+```
+<box width=10em height=10em border-color=black vertical-align=middle>My text</box>
+```
+
 ## Width
 ![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/alert_width_shadow.png)
 
