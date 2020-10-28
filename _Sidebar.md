@@ -28,3 +28,4 @@ Elements
 - [Heading](Heading)
 - [Horizontal Line](Horizontal-line)
 - [Quiz](Quiz)
+- [Step](Step)
