@@ -29,6 +29,7 @@ Elements
 - [Horizontal Line](Horizontal-line)
 - [Listgroup](Listgroup)
 - [Pagenation](Pagenation)
+- [Placeholder](Placeholder)
 - [Quiz](Quiz)
 - [Statistic](Statistic)
 - [Step](Step)
