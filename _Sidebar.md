@@ -23,3 +23,4 @@ Elements
 - [Collapse](Collapse)
 - [Columns, Rows & Grids](Columns,-Rows-&-Grids)
   - [Grids](Columns,-Rows-&-Grids#Grids)
+- [Heading](Heading)
