@@ -2,6 +2,8 @@
 
 Common Attributes
 - [Alignment](Common-Attributes#alignment)
+- [Border](Common-Attributes#border)
+- [Round Corners](Common-Attributes#rounded-corners)
 - [Shadow](Common-Attributes#shadow)
 - [Styles](Common-Attributes#styles)
 - [Text alignment](Common-Attributes#text-alignment)
@@ -13,3 +15,4 @@ Elements
 - [Alert](Alert)
 - [Badge](Badge)
 - [Blockquote](Blockquote)
+- [Box](Box)
