@@ -12,3 +12,4 @@ Elements
 - [Accordion](Accordion)
 - [Alert](Alert)
 - [Badge](Badge)
+- [Blockquote](Blockquote)
