@@ -1,5 +1,10 @@
-```
-<alert [primary|secondary|success|danger|warning|info|light|dark]>
+![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/alerts.png)
 
-</alert>
+Shows an alert element on the page.
+
+Links are automatically coloured to the same style (if a [style](Common-Attributes#styles) is set)
+
+## Example Syntax
+```
+<alert>A simple secondary alert - check it out!</alert>
 ```
