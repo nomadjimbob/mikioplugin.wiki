@@ -41,6 +41,6 @@
 - [Step](Step)
 - [Tab Group](Tab-Group)
 
-** Customisation **
+**Customisation**
 - [Styles](Styles)
 - [Types](Types)
