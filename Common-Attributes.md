@@ -1,8 +1,7 @@
 Common Attributes are available on most elements across the Mikio Plugin range.
 
-
 ## Alignment
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/alert_alignment.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/alert_alignment.png)
 
 Aligns an element on the page
 
@@ -14,7 +13,7 @@ Aligns an element on the page
 ```
 
 ## Border
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/box_border.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/box_border.png)
 
 Applies a border to the element.
 
@@ -32,7 +31,7 @@ Applies a border to the element.
 ```
 
 ## Height
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/box_height.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/box_height.png)
 
 Sets the height of the element. Sizes can be in `%`, `px`, `rem` or `em`.
 
@@ -42,7 +41,7 @@ Sets the height of the element. Sizes can be in `%`, `px`, `rem` or `em`.
 ```
 
 ## Rounded Corners
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/box_rounded_corner.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/box_rounded_corner.png)
 
 Adds rounded corners (or border radius) to an element. Supports `px`, `em`, `rem` and `%`.
 
@@ -55,7 +54,7 @@ Adds rounded corners (or border radius) to an element. Supports `px`, `em`, `rem
 ```
 
 ## Styles
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/alerts.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/alerts.png)
 
 Styles elements using the standard Bootstrap colors. Supports the styles:
   * primary
@@ -80,7 +79,7 @@ Styles elements using the standard Bootstrap colors. Supports the styles:
 ```
 
 ## Text Alignment
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/card_text_alignment.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/card_text_alignment.png)
 
 Aligns text within an element
 
@@ -103,7 +102,7 @@ With supporting text below as a natural lead-in to additional content.
 ```
 
 ## Tooltip
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/tooltip.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/tooltip.png)
 
 Adds a tooltip that is displayed when the cursor hovers over
 
@@ -113,7 +112,7 @@ Adds a tooltip that is displayed when the cursor hovers over
 ```
 
 ## URL
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/button.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/button.png)
 
 Some elements support a URL attribute that opens a page when the user clicks.
 
@@ -128,7 +127,7 @@ Some elements support a URL attribute that opens a page when the user clicks.
 
 
 ## Vertical Alignment
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/vertical_align.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/vertical_align.png)
 
 Sets the elements vertical alignment
 
@@ -138,7 +137,7 @@ Sets the elements vertical alignment
 ```
 
 ## Width
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/alert_width_shadow.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/alert_width_shadow.png)
 
 Sets the width of the element. Sizes can be in `%`, `px`, `rem` or `em`.
 
