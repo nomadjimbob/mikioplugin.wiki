@@ -1,4 +1,4 @@
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/steps.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/steps.png)
 
 Adds a step progress element
 

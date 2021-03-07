@@ -1,4 +1,4 @@
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/tabs.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/tabs.png)
 
 Allows you to collate information across tabs on your DokuWiki page
 

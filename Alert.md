@@ -1,4 +1,4 @@
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/alerts.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/alerts.png)
 
 Shows an alert element on the page.
 

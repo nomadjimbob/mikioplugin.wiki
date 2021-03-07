@@ -1,4 +1,4 @@
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/card.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/card.png)
 
 Creates a card element
 
@@ -12,7 +12,7 @@ Some quick example text to build on the card title and make up the bulk of the c
 ```
 
 ##
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/card_header_footer.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/card_header_footer.png)
 
 ```
 <card header="Featured" footer="2 days ago" title="Special title treatment" text-center>
@@ -23,7 +23,7 @@ With supporting text below as a natural lead-in to additional content.
 ```
 
 ## Horizontal
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/card_horizontal.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/card_horizontal.png)
 
 ```
 <card placeholder-text="Card image" title="Card title" footer="Last updated 3 mins ago" horizontal>This is a wider card with supporting text below as a natural lead-in to additional content. This content is a little bit longer.</card>

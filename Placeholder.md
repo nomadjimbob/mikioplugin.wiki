@@ -1,4 +1,4 @@
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/placeholder.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/placeholder.png)
 
 Adds a placeholder element to the page
 

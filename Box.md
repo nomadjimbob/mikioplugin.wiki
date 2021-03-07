@@ -1,4 +1,4 @@
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/box.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/box.png)
 
 Used to enclose content for layouts and styling
 
@@ -9,7 +9,7 @@ Used to enclose content for layouts and styling
 ```
 
 ### Reveal
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/reveal.gif)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/reveal.gif)
 
 ## Attributes
 **reveal**: Covers the content inside the box, revealing the content when the mouse is hovered over the element\

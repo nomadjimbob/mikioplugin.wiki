@@ -1,4 +1,4 @@
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/collapse.gif)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/collapse.gif)
 
 Created a collapsible element. The element is required to have a `id` value which is referenced by a button using the buttons `collapse-id` attribute.
 

@@ -1,6 +1,6 @@
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/col_1.png)
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/col_2.png)
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/col_4.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/col_1.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/col_2.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/col_4.png)
 
 
 ## Example Syntax
@@ -23,7 +23,7 @@
 ```
 
 ### Column Widths
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/col_3.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/col_3.png)
 
 Each row supports a column with up to 12 spaces. By placing a width identifier in a column element, you can create different width columns
 
@@ -36,7 +36,7 @@ Each row supports a column with up to 12 spaces. By placing a width identifier i
 ```
 
 ### Advanced Layouts
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/col_advance.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/col_advance.png)
 
 You can combine row and column elements to create complex layouts. However this is not recommended as it can break on smaller screens
 
@@ -55,7 +55,7 @@ You can combine row and column elements to create complex layouts. However this 
 **1-12**: Sets the width of the column
 
 # Grids
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/col_grid.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/col_grid.png)
 
 Grid allows creating a grid and populating with boxes. Boxes do not need to be in order as they can specify which column/row they sit on and their spans. However when in mobile mode, the grid is collapsed and boxes are displayed in written order.
 

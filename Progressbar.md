@@ -1,4 +1,4 @@
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/progress.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/progress.png)
 
 ## Example Syntax
 ```
@@ -13,7 +13,7 @@
 
 ## Striped and Animated
 
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/progress_anim.gif)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/progress_anim.gif)
 
 ```
 <progressbar danger striped animated width=75>

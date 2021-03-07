@@ -1,4 +1,4 @@
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/buttons.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/buttons.png)
 
 Adds buttons to your DokuWiki pages that can also be links using the [URL common attribute](Common-Attributes#url).
 
@@ -16,7 +16,7 @@ Adds buttons to your DokuWiki pages that can also be links using the [URL common
 ```
 
 ### Outline
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/button_outline.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/button_outline.png)
 
 ```
 <button outline-primary>Primary</button>
@@ -30,8 +30,8 @@ Adds buttons to your DokuWiki pages that can also be links using the [URL common
 ```
 
 ### Sizes
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/button_large.png)
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/button_small.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/button_large.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/button_small.png)
 
 ```
 <button large primary>Large button</button>
@@ -42,7 +42,7 @@ Adds buttons to your DokuWiki pages that can also be links using the [URL common
 ```
 
 ### Block
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/button_block.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/button_block.png)
 
 ```
 <button block primary>Block level button</button>
@@ -50,8 +50,8 @@ Adds buttons to your DokuWiki pages that can also be links using the [URL common
 ```
 
 ### States
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/button_active.png)
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/button_disabled.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/button_active.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/button_disabled.png)
 
 ```
 <button active primary url="https://github.com/">Primary link</button>
@@ -71,8 +71,8 @@ Adds buttons to your DokuWiki pages that can also be links using the [URL common
 **collapse-id**: The collapse element to toggle
 
 # Button Groups
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/button_group.png)
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/button_group_vertical.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/button_group.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/button_group_vertical.png)
 
 Combines buttons into a non-breaking group
 

@@ -1,4 +1,4 @@
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/accordion.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/accordion.png)
 
 The accordion element allows you to group information for the user, allowing to show and hide the contents of each accordion item.
 

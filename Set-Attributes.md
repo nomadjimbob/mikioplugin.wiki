@@ -14,5 +14,5 @@ The above sets elements that have the attribute `attr=mybox` to have the attribu
 <box attr=otherbox>The box 4</box>
 ```
 
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/setattr.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/setattr.png)
 

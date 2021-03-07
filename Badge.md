@@ -1,4 +1,4 @@
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/badge_heading.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/badge_heading.png)
 
 Add a badge to your page or inside elements
 
@@ -14,14 +14,14 @@ Add a badge to your page or inside elements
 ```
 
 ## Button badges
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/badge_button.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/badge_button.png)
 
 ```
 <button large>Notifications <badge light>4</badge></button>
 ```
 
 ## Button styles
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/badge_styles.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/badge_styles.png)
 
 ```
 <badge primary>Primary</badge>
@@ -35,7 +35,7 @@ Add a badge to your page or inside elements
 ```
 
 ## Button styles (pill)
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/badge_styles_pill.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/badge_styles_pill.png)
 
 ```
 <badge primary>Primary</badge>
@@ -49,7 +49,7 @@ Add a badge to your page or inside elements
 ```
 
 ## Button common attributes
-![](https://github.com/nomadjimbob/nomadjimbob/raw/master/images/mikioplugin/badge_misc.png)
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/badge_misc.png)
 
 ```
 <badge primary shadow>Primary</badge>
