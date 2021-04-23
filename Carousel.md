@@ -15,7 +15,7 @@ A carousel item. By default images in the carousel are set to be contained withi
 **indicators**: True or false to show the slide indicators (default is true)\
 **start**: Automatically start the carousel transitions\
 **slide**: Use the sliding effect when transitioning between slides\
-**fade**: Use the fade effect when transitioning between slides
+**fade**: Use the fade effect when transitioning between slides\
 **cover**: True or false to use the image to cover the space instead of contain the entire image\
 
 ## Attributes (Carousel Item)
@@ -25,5 +25,5 @@ A carousel item. By default images in the carousel are set to be contained withi
 **placeholder-text**: The text to display on the slides background. This is ignored when the `image` attribute is used\
 **title**: Title text displayed on the slide\
 **text**: Slide text displayed on the slide\
-**url**: The URL to open when the user clicks on the slide
-**cover**: True or false to use the image to cover the space instead of contain the entire image\
+**url**: The URL to open when the user clicks on the slide\
+**cover**: True or false to use the image to cover the space instead of contain the entire image
