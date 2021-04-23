@@ -16,7 +16,7 @@ A carousel item. By default images in the carousel are set to be contained withi
 **start**: Automatically start the carousel transitions\
 **slide**: Use the sliding effect when transitioning between slides\
 **fade**: Use the fade effect when transitioning between slides\
-**cover**: True or false to use the image to cover the space instead of contain the entire image\
+**cover**: True or false to use the image to cover the space instead of contain the entire image
 
 ## Attributes (Carousel Item)
 **background-color**: The slides background color. Can be in the format of `HEX` or `RGBA`\
