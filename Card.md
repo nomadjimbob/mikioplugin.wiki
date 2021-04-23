@@ -32,6 +32,7 @@ With supporting text below as a natural lead-in to additional content.
 ## Attributes
 **title**: Inserts a title element into the cards body\
 **subtitle**: Inserts a subtitle element into the cards body\
+**no-body**: Removes any padding in the card body\
 \
 **horizontal**: Displays the card horizontally\
 \
