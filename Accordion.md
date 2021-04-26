@@ -4,7 +4,7 @@ The accordion element allows you to group information for the user, allowing to 
 
 By default, all accordion items are collapsed. You can use the `show` attribute to default the accordion item to be shown or expanded.
 
-The accordions width will be 100% of the space. To limit the elements width, insert it inside a [column](https://github.com/nomadjimbob/mikioplugin/wiki/Columns,-Rows-&-Grids).
+An accordion is a block element and its width will be 100% of the space available. To limit the elements width, insert it inside a [column](https://github.com/nomadjimbob/mikioplugin/wiki/Columns,-Rows-&-Grids).
 
 ## Example Syntax
 Create an accordion with 3 items titled Item 1, Item 2 and Item 3. All items are hidden (collapsed) by default with the exception of the first item due to the `show` attribute set.
