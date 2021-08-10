@@ -32,10 +32,12 @@ With supporting text below as a natural lead-in to additional content.
 ## Attributes
 **title**: Inserts a title element into the cards body\
 **subtitle**: Inserts a subtitle element into the cards body\
+**no-body**: Removes any padding in the card body\
 \
 **horizontal**: Displays the card horizontally\
 \
-**image**: Displays an image at the top of the card\
+**image**: Displays an image at the top of the card (contained within the object)\
+**image-cover**: True or false to use the image to cover the space instead of contain the entire image\
 **footer-image**: Displays an image at the bottom of the card\
 \
 **placeholder-text**: Displays a placeholder with the text at the top of the card\

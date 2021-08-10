@@ -53,6 +53,19 @@ Adds rounded corners (or border radius) to an element. Supports `px`, `em`, `rem
 <box width=10em round=100%>{{:badgeduino_002b.jpg?nolink|}}</box>
 ```
 
+## Shadow
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/button_shadow.png)
+
+Adds a shadow to an element.
+
+### Example Syntax
+```
+<button>No shadow</button>
+<button shadow>Normal shadow</button>
+<button shadow-large>Large shadow</button>
+<button shadow-small>Small shadow</button>
+```
+
 ## Styles
 ![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/alerts.png)
 
