@@ -12,7 +12,7 @@ Some quick example text to build on the card title and make up the bulk of the c
 ```
 
 ##
-![](https://raw.githubusercontent.com/wiki/nomadjimbob/mikioplugin/images/card_header_footer.png)
+![](https://raw.githubusercontent.com/wiki/nomadjimbob/mikioplugin/images/card-header-footer.png)
 
 ```
 <card header="Featured" footer="2 days ago" title="Special title treatment" text-center>
