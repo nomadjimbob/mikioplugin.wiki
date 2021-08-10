@@ -1,4 +1,4 @@
-![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/card.png)
+![](https://raw.githubusercontent.com/wiki/nomadjimbob/mikioplugin/images/card.png)
 
 Creates a card element
 
@@ -12,7 +12,7 @@ Some quick example text to build on the card title and make up the bulk of the c
 ```
 
 ##
-![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/card_header_footer.png)
+![](https://raw.githubusercontent.com/wiki/nomadjimbob/mikioplugin/images/card_header_footer.png)
 
 ```
 <card header="Featured" footer="2 days ago" title="Special title treatment" text-center>
@@ -83,5 +83,39 @@ This is my list group
 <listgroup-item>Item 3</listgroup-item>
 </listgroup>
 <card-footer>Footer text</card-footer>
+</card>
+```
+
+### Buttons
+
+All elements inside a card receive a width of 100% as part of the CSS flexbox styling. This means that items such as buttons will be treated as block elements and you will be required to explicitly set their [width](Common-Attributes#width) and [alignment](Common-Attributes#alignment).
+
+![](https://raw.githubusercontent.com/wiki/nomadjimbob/mikioplugin/images/card-header-footer-center-button.png)
+```
+<card header="Featured" footer="2 days ago" title="Special title treatment" text-center>
+With supporting text below as a natural lead-in to additional content.
+
+<button align-enter width=10rem>Go somewhere</button>
+</card>
+```
+
+### Multiple Buttons
+
+Even setting the width of an object as above, the element will still block the entire row and force siblings onto the next line as per the image below:
+
+![](https://raw.githubusercontent.com/wiki/nomadjimbob/mikioplugin/images/card-header-footer-center-button-x2.png)
+
+This can be overcome using [columns and rows](Columns,-Rows-&-Grids) such as:
+
+![](https://raw.githubusercontent.com/wiki/nomadjimbob/mikioplugin/images/card-header-footer-center-button-x2-centered.png)
+
+```
+<card header="Featured" footer="2 days ago" title="Special title treatment" text-center>
+With supporting text below as a natural lead-in to additional content.
+
+<row>
+<button align-right width=10rem>Go somewhere</button>
+<button align-left width=10rem>Go somewhere</button>
+</row>
 </card>
 ```
