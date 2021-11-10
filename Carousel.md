@@ -12,7 +12,7 @@ A carousel item. By default images in the carousel are set to be contained withi
 
 ## Attributes (Carousel)
 **controls**: True or false to show the left/right controls (default is true)\
-**indicators**: True or false to show the slide indicators (default is true)\
+**indicators**: True, false or circle to show the slide indicators (default is true)\
 **start**: Automatically start the carousel transitions\
 **slide**: Use the sliding effect when transitioning between slides\
 **fade**: Use the fade effect when transitioning between slides\
