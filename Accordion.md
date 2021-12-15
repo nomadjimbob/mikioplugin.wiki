@@ -18,7 +18,9 @@ Create an accordion with 3 items titled Item 1, Item 2 and Item 3. All items are
 
 ## Attributes
 ### Accordion
-_No attributes used_
+| Attribute | Details |
+| --------- | ------- |
+| **autoclose** | Automatically close any other opened accordion items other than the one clicked. |
 
 ### Accordion Item
 | Attribute | Details |
