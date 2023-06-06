@@ -11,3 +11,7 @@ Add a navigation dropdown on your DokuWiki site.
   * [[item3|Item 3]]
 </nav>
 ```
+
+## Attributes
+**title**: The text to display for the dropdown item\
+**icon**: Icon string to use for the dropdown title (optional)
