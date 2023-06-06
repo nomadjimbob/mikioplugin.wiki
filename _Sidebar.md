@@ -33,6 +33,7 @@
 - [Horizontal Line](Horizontal-line)
 - [Icons](Icons)
 - [Listgroup](Listgroup)
+- [Nav](Nav)
 - [Pagenation](Pagenation)
 - [Placeholder](Placeholder)
 - [Progressbar](Progressbar)
