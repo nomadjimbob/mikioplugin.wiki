@@ -38,6 +38,7 @@
 - [Placeholder](Placeholder)
 - [Progressbar](Progressbar)
 - [Quiz](Quiz)
+- [Small](Small)
 - [Statistic](Statistic)
 - [Step](Step)
 - [Tab Group](Tab-Group)
