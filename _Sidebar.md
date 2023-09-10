@@ -22,6 +22,7 @@
 - [Badge](Badge)
 - [Blockquote](Blockquote)
 - [Box](Box)
+- [BR](BR)
 - [Button](Button)
   - [Button Group](Button#Button-Groups)
 - [Card](Card)
