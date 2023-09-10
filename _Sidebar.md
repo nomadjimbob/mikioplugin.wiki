@@ -42,5 +42,6 @@
 - [Statistic](Statistic)
 - [Step](Step)
 - [Tab Group](Tab-Group)
+- [Text](Text)
 
 [**Customisation**](Customising)
