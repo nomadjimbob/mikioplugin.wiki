@@ -1,5 +1,7 @@
 [**Home**](Home)
 
+[Disabling Tags](Disabling-Tags)
+
 **Common Attributes**
 - [Alignment](Common-Attributes#alignment)
 - [Border](Common-Attributes#border)
