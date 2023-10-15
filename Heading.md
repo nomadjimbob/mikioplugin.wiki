@@ -13,6 +13,6 @@ The following headings are not recognized by dokuwiki for TOC or can be linked/a
 ```
 
 ## Attributes
-**1-5**: Size of the header (default is 1)\ 
-**color**: The color of the header text\ 
-**text-decoration**: The decoration of the header text\ 
+**1-5**: Size of the header (default is 1)\
+**color**: The color of the header text\
+**text-decoration**: The decoration of the header text\
