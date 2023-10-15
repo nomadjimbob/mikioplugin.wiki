@@ -31,7 +31,11 @@ With supporting text below as a natural lead-in to additional content.
 
 ## Attributes
 **title**: Inserts a title element into the cards body\
+**title-text-align**: Align the title text\
+**title-text-color**: Color the title text\
 **subtitle**: Inserts a subtitle element into the cards body\
+**subtitle-text-align**: Align the subtitle text\
+**subtitle-text-color**: Color the subtitle text\
 **no-body**: Removes any padding in the card body\
 \
 **horizontal**: Displays the card horizontally\
@@ -46,7 +50,11 @@ With supporting text below as a natural lead-in to additional content.
 **overlay**: Displays either the `image` or `placeholder-text` underneath the card
 \
 **header**: Displays a card header with text\
+**header-text-align**: Align the header text\
+**header-text-color**: Color the header text\
 **footer**: Displays a card footer with text\
+**footer-text-align**: Align the footer text\
+**footer-text-color**: Color the footer text\
 **footer-small**: Displays a card footer with small text
 
 # Individual Elements
