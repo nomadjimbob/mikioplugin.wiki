@@ -10,6 +10,7 @@
 - [Shadow](Common-Attributes#shadow)
 - [Styles](Common-Attributes#styles)
 - [Text alignment](Common-Attributes#text-alignment)
+- [Text decoration](Common-Attributes#text-decoration)
 - [Tooltip](Common-Attributes#tooltip)
 - [URL](Common-Attributes#url)
 - [Vertical Alignment](Common-Attributes#vertical-alignment)
