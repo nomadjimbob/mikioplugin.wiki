@@ -51,6 +51,15 @@ The colorful flowers bloomed <text color="#e59c09">vibrantly in the lush garden<
 The colorful flowers bloomed <text background-color=orange>vibrantly</text> in the lush garden under the warm, golden sun.
 ```
 
+### Text Decoration
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/text_decoration.png)
+
+```
+<text text-decoration=underline>The colorful flowers bloomed vibrantly in the lush garden under the warm, golden sun.</text>
+<text text-decoration=overline>The colorful flowers bloomed vibrantly in the lush garden under the warm, golden sun.</text>
+<text text-decoration=line-through>The colorful flowers bloomed vibrantly in the lush garden under the warm, golden sun.</text>
+<text text-decoration="underline red double 5px">The colorful flowers bloomed vibrantly in the lush garden under the warm, golden sun.</text>
+```
 
 ## Attributes
 **block**: Sets the button to be block level (full width)\
@@ -59,3 +68,4 @@ The colorful flowers bloomed <text background-color=orange>vibrantly</text> in t
 **weight**: Sets the text weight (normal, bold, bolder or number thickness)\
 **background-color**: Sets the text background color (color name or hex)\
 **line-height**: Sets the text line height\
+**text-decoration**: Applies text decoration to the element
