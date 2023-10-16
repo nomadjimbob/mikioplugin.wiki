@@ -15,30 +15,42 @@ CSS Stylesheets are loaded after the Mikio Plugin stylesheet and should be able 
 ## Custom Element Styles
 Some elements contain built-in [styles](styles) such as `primary`, `secondary`, `success`, etc, however you can add your own styles using custom stylesheets.
 
-For an example, to add a new `accent` style:
+For an example, to add a new `raven` style:
 
-1. Create a new `variables.less` file in the `styles` directory that contains the following LESS variables:
-
-```
-@accent-btn-text-color: #fff;
-@accent-btn-bg-color: #6d2585;
-@accent-btn-border-color: #91679e;
-@accent-btn-hover-text-color: #ffffff;
-@accent-btn-hover-bg-color: #c499d1;
-@accent-btn-hover-border-color: #63416e;
-@accent-alert-text-color: #ffffff;
-@accent-alert-bg-color: #91679e;
-@accent-alert-border-color: #63416e;
-```
-
-**Note**: all the above variables are required.
-
-2. New link the LESS variables to the Mikio Plugin stylesheet by creating a new `styles.less` file in the `styles` directory that contains the following code:
+1. Create a new `variables.css` file in the `styles` directory that contains the following structure:
 
 ```
-._mikiop-custom-type(accent);
+:root {
+    --mikiop-raven-text-color: #910091;
+    --mikiop-raven-background-color: #F6CEFC;
+    --mikiop-raven-border-color: #910091;
+    --mikiop-raven-text-hover-color: #910091;
+    --mikiop-raven-background-hover-color: #F6CEFC;
+    --mikiop-raven-border-hover-color: #910091;
+    --mikiop-raven-light-text-color: #910091;
+    --mikiop-raven-light-background-color: #F6CEFC;
+    --mikiop-raven-light-border-color: #910091;
+}
+
+:root[data-theme="theme-dark"] {
+    --mikiop-raven-text-color: #0c5460;
+    --mikiop-raven-background-color: #117a8b;
+    --mikiop-raven-border-color: #0c5460;
+    --mikiop-raven-text-hover-color: #0c5460;
+    --mikiop-raven-background-hover-color: #117a8b;
+    --mikiop-raven-border-hover-color: #0c5460;
+    --mikiop-raven-light-text-color: #0c5460;
+    --mikiop-raven-light-background-color: #117a8b;
+    --mikiop-raven-light-border-color: #0c5460;
+}
 ```
 
-You can see that the parameter within the function `_mikiop-custom-type` matches the variable prefix in the `variables.less` file.
+**Note**: all the above variables are required. The `theme-dark` section is the colours used in dark mode of the browser.
 
-3. You can now use the new `accent` type in elements such as `<alert accent>My Alert</alert>` or `<alert type=accent>My Alert</alert>`
+2. Now link the CSS variables to a style by creating a new `styles.less` file in the `styles` directory that contains the following code:
+
+```
+._mikiop-custom-type(raven);
+```
+
+3. You can now use the new `raven` type in elements such as `<alert raven>My Alert</alert>` or `<alert type=raven>My Alert</alert>`
