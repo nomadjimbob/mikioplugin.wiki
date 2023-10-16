@@ -114,6 +114,20 @@ With supporting text below as a natural lead-in to additional content.
 </card>
 ```
 
+## Text Decoration
+![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/text_decoration.png)
+
+Applies text decorations within an element
+
+### Example Syntax
+```
+<text text-decoration=underline>The colorful flowers bloomed vibrantly in the lush garden under the warm, golden sun.</text>
+<text text-decoration=overline>The colorful flowers bloomed vibrantly in the lush garden under the warm, golden sun.</text>
+<text text-decoration=line-through>The colorful flowers bloomed vibrantly in the lush garden under the warm, golden sun.</text>
+<text text-decoration="underline red double 5px">The colorful flowers bloomed vibrantly in the lush garden under the warm, golden sun.</text>
+```
+
+
 ## Tooltip
 ![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/tooltip.png)
 
