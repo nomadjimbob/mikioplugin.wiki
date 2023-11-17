@@ -20,7 +20,7 @@ For an example, to add a new `raven` style:
 1. Create a new `variables.css` file in the `styles` directory that contains the following structure:
 
 ```
-:root {
+:root[data-theme="theme-light"] {
     --mikiop-raven-text-color: #910091;
     --mikiop-raven-background-color: #F6CEFC;
     --mikiop-raven-border-color: #910091;
