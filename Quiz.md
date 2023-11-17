@@ -44,7 +44,7 @@ Add simple multiple choice quizzes to your site
 **text**: Descriptive text for the quiz item\
 **options**: Options for the quiz item, separated by the pipe (|) character\
 **answer**: The answer to this quiz item. If `multiple` is used, Then all the options must be selected listed in `answer` separated by the pipe (|) character\
-**score**: The score for each option in this quiz item. There must be a number for each option separated by the pipe (|) character. For invalid options, use a score of 0
+**scores**: The score for each option in this quiz item. There must be a number for each option separated by the pipe (|) character. For invalid options, use a score of 0
 
 ## Notes
 - You can combine multiple and choice types in the same quiz. If a quiz item has both `score` and `answer`, then `score` will take preference, however it is not recommended in mixing these 2 attributes within a quiz item.
