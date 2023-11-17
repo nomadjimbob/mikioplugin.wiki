@@ -16,9 +16,9 @@ Add simple multiple choice quizzes to your site
 ### Scoring Quiz
 ```
 <quiz resettable>
-<quiz-item multiple question="What is the best animal?" text="I don't know" options="dog|cat" score="1000|100000">
-<quiz-item multiple question="What is the best food?" options="chicken|fish" score="1|5">
-<quiz-item choice question="What is the fruit?" options="banana|apple" score="10|15">
+<quiz-item multiple question="What is the best animal?" text="I don't know" options="dog|cat" scores="1000|100000">
+<quiz-item multiple question="What is the best food?" options="chicken|fish" scores="1|5">
+<quiz-item choice question="What is the fruit?" options="banana|apple" scores="10|15">
 </quiz>
 ```
 
