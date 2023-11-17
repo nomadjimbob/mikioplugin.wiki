@@ -25,6 +25,7 @@ Add simple multiple choice quizzes to your site
 
 ## Attributes (Quiz)
 **resettable**: Shows the option to reset and retake the quiz after submission\
+**full**: Shows the quiz in its entirety instead of paginated\
 **reset-text**: Change the retry button text. Default is "Retry"\
 **submit-text**: Change the submit button text. Default is "Submit"\
 **prev-text**: Change the previous page button text. Default is "Prev"\
