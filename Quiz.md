@@ -52,4 +52,26 @@ Quiz supports [styles](https://github.com/nomadjimbob/mikioplugin/wiki/Quiz/Comm
 
 ## Notes
 - You can combine multiple and choice types in the same quiz. If a quiz item has both `score` and `answer`, then `score` will take preference, however it is not recommended in mixing these 2 attributes within a quiz item.
+
 - If a quiz item text begins with a letter/number and a closing bracket/colon, [ie a) / 1:] then only that prefix is shown on the answer page.
+
+- The results can be styled manually using the `variables.css` file in `/styles/` (It may need to be created if it does not exist).
+
+```css
+// make the question result font color blue
+.mikiop-quiz-result .mikiop-quiz-result-question {
+    color: blue;
+}
+
+// make the question result question itself be red and bold
+.mikiop-quiz-result .mikiop-quiz-result-question strong {
+    color: red;
+    font-weight: bold;
+}
+
+// change the total result to be bold and font size 24pt
+.mikiop-quiz-result .mikiop-quiz-result-total {
+    font-weight: bold;
+    font-size: 24pt;
+}
+```
