@@ -1,6 +1,8 @@
 [**Home**](Home)
 
-[Disabling Tags](Disabling-Tags)
+[Disabling Tags](Disabling-Tags)\
+[Customisation](Customising)\
+[Markdown](Markdown)
 
 **Common Attributes**
 - [Alignment](Common-Attributes#alignment)
@@ -47,5 +49,3 @@
 - [Step](Step)
 - [Tab Group](Tab-Group)
 - [Text](Text)
-
-[**Customisation**](Customising)
