@@ -24,10 +24,13 @@ Add simple multiple choice quizzes to your site
 
 
 ## Attributes (Quiz)
+Quiz supports [styles](https://github.com/nomadjimbob/mikioplugin/wiki/Quiz/Common-Attributes#styles) that are applied to buttons. By default Prev/Next buttons will use the style while Submit/Retry will use the outline version (or standard if you are using outline initially). This function can be overridden using the `submit-type` attribute.
+
 **resettable**: Shows the option to reset and retake the quiz after submission\
 **full**: Shows the quiz in its entirety instead of paginated\
 **reset-text**: Change the retry button text. Default is "Retry"\
 **submit-text**: Change the submit button text. Default is "Submit"\
+**status-type**: Override the submit/retry button [style type](https://github.com/nomadjimbob/mikioplugin/wiki/Quiz/Common-Attributes#styles)\
 **prev-text**: Change the previous page button text. Default is "Prev"\
 **next-text**: Change the next page button text. Default is "Next"\
 **correct-text**: Change the word used for "Correct". Default is "Correct"\
