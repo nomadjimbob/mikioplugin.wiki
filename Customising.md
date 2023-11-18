@@ -53,4 +53,4 @@ For an example, to add a new `raven` style:
 ._mikiop-custom-type(raven);
 ```
 
-3. You can now use the new `raven` type in elements such as `<alert raven>My Alert</alert>` or `<alert type=raven>My Alert</alert>`
+3. You can now use the new `raven` type in elements such as `<alert raven>My Alert</alert>` or `<alert type=raven>My Alert</alert>`. An `outline-raven` style will also be generated based on your variables.
