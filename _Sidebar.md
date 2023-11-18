@@ -1,8 +1,8 @@
 [**Home**](Home)
 
-[Disabling Tags](Disabling-Tags)\
-[Customisation](Customising)\
-[Markdown](Markdown)
+- [Disabling Tags](Disabling-Tags)
+- [Customisation](Customising)
+- [Markdown](Markdown)
 
 **Common Attributes**
 - [Alignment](Common-Attributes#alignment)
