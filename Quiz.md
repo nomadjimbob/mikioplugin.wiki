@@ -58,18 +58,18 @@ Quiz supports [styles](https://github.com/nomadjimbob/mikioplugin/wiki/Quiz/Comm
 - The results can be styled manually using the `variables.css` file in `/styles/` (It may need to be created if it does not exist).
 
 ```css
-// make the question result font color blue
+/* make the question result font color blue */
 .mikiop-quiz-result .mikiop-quiz-result-question {
     color: blue;
 }
 
-// make the question result question itself be red and bold
+/* make the question result question itself be red and bold */
 .mikiop-quiz-result .mikiop-quiz-result-question strong {
     color: red;
     font-weight: bold;
 }
 
-// change the total result to be bold and font size 24pt
+/* change the total result to be bold and font size 24pt */
 .mikiop-quiz-result .mikiop-quiz-result-total {
     font-weight: bold;
     font-size: 24pt;
