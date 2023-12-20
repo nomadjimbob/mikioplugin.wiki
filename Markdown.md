@@ -24,4 +24,4 @@ To use bold and italic in the output of an attribute, surround the text using tr
 
 `this is ***bold and italic***`:    this is ***bold and italic***\
 `***bold and italic is the future***`:    ***bold and italic is the future***\
-`only the letter a in ***a**lphabet`:    only the letter a in ***a***lphabet
+`only the letter a in ***a***lphabet`:    only the letter a in ***a***lphabet
