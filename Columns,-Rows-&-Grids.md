@@ -1,3 +1,7 @@
+```
+ℹ️ Some DokuWiki elements such as headers are not supported inside Columns, Rows and Grids
+```
+
 ![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/col_1.png)
 ![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/col_2.png)
 ![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/col_4.png)
