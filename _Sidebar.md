@@ -44,6 +44,7 @@
 - [Placeholder](Placeholder)
 - [Progressbar](Progressbar)
 - [Quiz](Quiz)
+- [Right Sidebar](Right-sidebar)
 - [Small](Small)
 - [Statistic](Statistic)
 - [Step](Step)
