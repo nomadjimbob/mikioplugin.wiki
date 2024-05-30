@@ -20,6 +20,6 @@
 ```
 
 ## Attributes
-**width**: The width of the progress bar fill 0-100
-**striped**: Display the progress bar as striped
+**width**: The width of the progress bar fill 0-100\ 
+**striped**: Display the progress bar as striped\ 
 **animated**: Display the progress bar as animated
