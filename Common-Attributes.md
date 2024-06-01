@@ -152,6 +152,14 @@ Some elements support a URL attribute that opens a page when the user clicks.
 <button url="http://www.my_anchor.com/">Go to my_anchor</button>
 ```
 
+### New Tab
+
+You can also append `newtab` attribute into the element and the URL will open in a new tab within the browser.
+
+```
+<button url="http://www.my_anchor.com/" newtab>Go to my_anchor</button>
+```
+
 
 ## Vertical Alignment
 ![](https://raw.githubusercontent.com/nomadjimbob/nomadjimbob/master/wiki/mikioplugin/images/vertical_align.png)
