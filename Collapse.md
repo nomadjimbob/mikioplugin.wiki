@@ -10,6 +10,7 @@ Created a collapsible element. The element is required to have a `id` value whic
 
 ## Attributes (Button)
 **collapse-id**: The collapse element ID to toggle
+**collapse-opened-text**: When the collapsed element is opened, rename the button to this value
 
 ## Attributes (Collapse)
 **id**: The ID referenced by the button
